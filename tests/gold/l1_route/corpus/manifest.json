@@ -1,0 +1,114 @@
+{
+  "generated_by": "tools/build_gold_corpus.py",
+  "note": "节选本逐页文本与源文件逐字相等（校验见 text_identical_to_source）",
+  "excerpts": [
+    {
+      "excerpt_file": "tests/gold/l1_route/corpus/dip_spec_excerpt.pdf",
+      "source_doc": "domain/corpus/grouper/dip_tech_spec_10_国家医疗保障按病种分值付费DIP技术规范10版.pdf",
+      "source_sha256": "97430c6ebcb48ab6a15bb68fddbef815c606bfb3c81afc5b53213a87d3e16097",
+      "excerpt_sha256": "3a2fe2cfa83a0b7eee48285afcb365451888499b6f6c9df4b31feae29c00931d",
+      "excerpt_pages": 10,
+      "page_map": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 50,
+        "9": 86,
+        "10": 88
+      },
+      "text_identical_to_source": true
+    },
+    {
+      "excerpt_file": "tests/gold/l1_route/corpus/settlement_spec_excerpt.pdf",
+      "source_doc": "domain/corpus/settlement/settlement_list_34_医疗保障基金结算清单及填写规范修订版.pdf",
+      "source_sha256": "7d581d27ce1882898e9f623d6d90c35cce0235d5123490418ed3165da5f36cc8",
+      "excerpt_sha256": "483c76839dad362c5826b5b18c2bd2d03111ab3454afd741e8bcec2aec4b0671",
+      "excerpt_pages": 20,
+      "page_map": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 11,
+        "10": 19,
+        "11": 37,
+        "12": 38,
+        "13": 45,
+        "14": 60,
+        "15": 80,
+        "16": 100,
+        "17": 130,
+        "18": 160,
+        "19": 200,
+        "20": 230
+      },
+      "text_identical_to_source": true
+    },
+    {
+      "excerpt_file": "tests/gold/l1_route/corpus/antibiotic_guide_excerpt.pdf",
+      "source_doc": "domain/corpus/prescribing/antibiotic_guide_2015_full_抗菌药物临床应用指导原则2015年版全文.pdf",
+      "source_sha256": "b8377be1edec51cb283e14ebe0bd65e9a1cafcab3122da4d91629c375e2ae55b",
+      "excerpt_sha256": "b62ff7776c5ca2371432dc09e694f2acf930de7b9a6bb37170719e63f5c78219",
+      "excerpt_pages": 16,
+      "page_map": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 13,
+        "7": 15,
+        "8": 17,
+        "9": 18,
+        "10": 19,
+        "11": 54,
+        "12": 55,
+        "13": 61,
+        "14": 70,
+        "15": 78,
+        "16": 83
+      },
+      "text_identical_to_source": true
+    },
+    {
+      "excerpt_file": "tests/gold/l1_route/corpus/social_insurance_law_excerpt.pdf",
+      "source_doc": "domain/corpus/regulation/social_insurance_law_中华人民共和国社会保险法2018修正.pdf",
+      "source_sha256": "ccc6fec361f00b83435ab82581009a84310f43aa852fd812d69d20729463fac8",
+      "excerpt_sha256": "528bbba13a8c6baecd2c9e3cbf6f3cd4641b3bee60d81a3b1bd713c9cf866b4b",
+      "excerpt_pages": 7,
+      "page_map": {
+        "1": 1,
+        "2": 2,
+        "3": 7,
+        "4": 12,
+        "5": 18,
+        "6": 23,
+        "7": 24
+      },
+      "text_identical_to_source": true
+    },
+    {
+      "excerpt_file": "tests/gold/l1_route/corpus/mrq_control_excerpt.pdf",
+      "source_doc": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "source_sha256": "757d26e50ee546cf1eae8ff5e270094929ee53d1f03c25ac2d6c8cbbf70bbe74",
+      "excerpt_sha256": "d7375461468d12f6e75c4c4b9797fff93377260558d2dc70c9a529c86969f971",
+      "excerpt_pages": 5,
+      "page_map": {
+        "1": 1,
+        "2": 3,
+        "3": 5,
+        "4": 8,
+        "5": 11
+      },
+      "text_identical_to_source": true
+    }
+  ]
+}

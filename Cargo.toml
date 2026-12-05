@@ -1,0 +1,31 @@
+[package]
+name = "medcom-report"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.98"
+description = "医共体报送报表抽取汇总 —— 成员单位报送 PDF 的版面抽取、区域指标口径归并与幂等写回"
+license = "MIT"
+publish = false
+
+[lib]
+name = "medcom_report"
+path = "src/lib.rs"
+
+[[bin]]
+name = "medcom-report"
+path = "src/main.rs"
+
+[dependencies]
+# 抽取内核：版面分类与位置感知抽取（本地别名，只改调用侧）
+pdf-core = { package = "pdf-inspector", version = "=1.26.1" }
+
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+csv = "1"
+sha2 = "0.10"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "json"] }
+anyhow = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

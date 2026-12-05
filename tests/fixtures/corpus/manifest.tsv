@@ -1,0 +1,4 @@
+sha256	url	file
+3df79d34abbca99308e79cb94461c1893582604d68329a41fd4bec1885e6adb4	https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf	w3c-dummy.pdf
+925853d98d67d5dae7473c635f932958e1695ce1029d23b2ecd2531cb65f1f14	https://cdn.jsdelivr.net/gh/mozilla/pdf.js@master/test/pdfs/basicapi.pdf	pdfjs-basicapi.pdf
+9c59fa59b3e5ac73f8fa894a11bd17f8c92030dcf6d91924f133f8887456b3bc	https://cdn.jsdelivr.net/gh/py-pdf/pypdf@main/resources/crazyones.pdf	pypdf-crazyones.pdf
